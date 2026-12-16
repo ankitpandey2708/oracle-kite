@@ -1,0 +1,14 @@
+[Unit]
+Description=Kite tap-to-login (web callback + Telegram bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/kitebot
+ExecStart=/home/ubuntu/kitebot/venv/bin/python -m kitebot.login_bot serve
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

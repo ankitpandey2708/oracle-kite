@@ -1,0 +1,9 @@
+[Unit]
+Description=Kite login reminder 09:05 IST on weekdays (only if not logged in)
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09:05:00 Asia/Kolkata
+Persistent=false
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,24 @@
+{
+ "run_date": "2026-12-17",
+ "data_until": "2026-12-16",
+ "fingerprint": {
+  "research.py": "43521bc64fcb",
+  "rules.py": "4767ed61d118",
+  "backtest.py": "ce2db4c5bee6",
+  "portfolio.py": "b6b12c2cfb0d",
+  "indicators.py": "f06ebb07b1fe",
+  "universe.py": "2e3ac14fb063",
+  "delivery.py": "cf7d06a7d464",
+  "strategies/__init__.py": "a174482813c9",
+  "strategies/alert.py": "4801b8b43454",
+  "strategies/dip.py": "f7bf37f22429",
+  "strategies/macd.py": "7636680ac0c3",
+  "strategies/momentum.py": "af1dc4594f26",
+  "strategies/random_buys.py": "916405c1e53d",
+  "strategies/sharpe.py": "ce34101de5d2",
+  "strategies/volume.py": "a92831811cbd",
+  "stock list": "nifty500",
+  ".env facts and safety rules": "c53cec368651"
+ },
+ "verdict": "  sharpe + sector+warnings             worst nudge window=101: score +0.59 (was +1.18); beats 100% of random runs -> PASS\n  sharpe + sector                      worst nudge window=101: score +0.52 (was +1.17); beats 100% of random runs -> fragile\n  sharpe + breadth+sector              worst nudge stop_pct=0.08: score +0.53 (was +0.98); beats 100% of random runs -> PASS\n\nStep 4: testing sharpe + sector+warnings once on 2022-03-08..today\n  Rs 1 lakh -> Rs 293,864  (holding the Nifty 500: Rs 175,106); worst fall 24%, lost 1/5 years, trades 84\nNote: uses today's Nifty 500 list (survivorship bias flatters every result)."
+}

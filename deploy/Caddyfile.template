@@ -1,0 +1,12 @@
+# HTTPS with an automatic Let's Encrypt certificate for the sslip.io name of the server IP.
+__HOST__ {
+	handle /kite/* {
+		reverse_proxy 127.0.0.1:8000
+	}
+	handle {
+		respond "Not found" 404
+	}
+	log {
+		output discard
+	}
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily paper-trading run (pretend money, no orders)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/kitebot
+ExecStart=/home/ubuntu/kitebot/venv/bin/python -m kitebot.paper
+TimeoutStartSec=1800

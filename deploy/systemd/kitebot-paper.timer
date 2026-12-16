@@ -1,0 +1,9 @@
+[Unit]
+Description=Paper-trading run, weekdays 16:00-20:00 IST hourly (repeats are no-ops)
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 16..20:00:00 Asia/Kolkata
+Persistent=false
+
+[Install]
+WantedBy=timers.target

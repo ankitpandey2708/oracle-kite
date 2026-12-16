@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+access_token.json
+__pycache__/
+*.pyc
+*.pem
+venv/
+.venv/
+*.log
+
+# Strategy rules document (kept local, not published)
+MACD_Crossover_Strategy_Rules.pdf
+
+# Strategy runtime data (candles cache, paper state, backtest output). Kept in git: the stock
+# lists and the research record (so "already researched / test used once" follows the code).
+data/*
+!data/nifty500.csv
+!data/nifty50.csv
+!data/research_last.json
+!data/research_lock.json

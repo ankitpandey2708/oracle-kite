@@ -1,0 +1,16 @@
+{
+ "chosen": {
+  "strategy": "sharpe",
+  "breadth_filter": false,
+  "sector_filter": true,
+  "avoid_warnings": true
+ },
+ "train": [
+  "2015-01-01",
+  "2022-03-07"
+ ],
+ "test_start": "2022-03-08",
+ "test_runs": 1,
+ "last_run": "2026-12-17",
+ "test_final": 293863.9811045
+}

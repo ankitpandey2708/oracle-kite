@@ -1,0 +1,8 @@
+[Unit]
+Description=Kite login Telegram reminder message
+
+[Service]
+Type=oneshot
+User=ubuntu
+WorkingDirectory=/home/ubuntu/kitebot
+ExecStart=/home/ubuntu/kitebot/venv/bin/python -m kitebot.login_bot notify reminder
